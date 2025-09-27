@@ -1,0 +1,133 @@
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.signup-container {
+  background-color: #d8a4ff; /* purple background */
+  width: 600px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  padding-bottom: 20px;
+}
+
+.signup-header {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(to right, #c4b5fd 50%, #d1fae5 50%);
+  padding: 10px 20px;
+}
+
+.baby-icon {
+  width: 70px;
+  margin-right: 10px;
+}
+
+.signup-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #3b0764;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px 40px;
+}
+
+.signup-form label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  color: black;
+}
+
+.signup-form input,
+.signup-form select {
+  width: 350px;
+  height: 35px;
+  background-color: #d4d4d8;
+  border: none;
+  border-radius: 20px;
+  padding: 0 15px;
+  font-size: 14px;
+  outline: none;
+}
+
+.with-icon {
+  position: relative;
+}
+
+.icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.calendar-icon::before {
+  
+  font-size: 18px;
+}
+
+/*.dropdown-icon::before {
+  content: "▼";
+  font-size: 14px;
+}*/
+
+.register-button {
+  margin-top: 20px;
+  background-color: #f87171;
+  border: none;
+  border-radius: 20px;
+  font-size: 18px;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+  width: 200px;
+  align-self: center;
+}
+
+.register-button:hover {
+  background-color: #ef4444;
+}
+
+.page-container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh; /* full page height */
+}
+
+.form-column {
+  flex: 0 0 70%; /* 70% of the width for the form */
+}
+
+.image-column {
+  flex: 0 0 30%; /* 30% for the image */
+  background-color: #d1fae5; /* mint green background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-column img {
+  max-width: 80%;
+  height: auto;
+}
+
+/* Mobile fallback - stack form and image */
+@media (max-width: 768px) {
+  .page-container {
+    flex-direction: column;
+  }
+  .form-column,
+  .image-column {
+    flex: 1 0 auto;
+    width: 100%;
+  }
+}
+

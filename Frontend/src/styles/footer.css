@@ -1,0 +1,29 @@
+/* footer.css */
+
+/* footer.css */
+
+.footer {
+  width: 100%;               /* Spread full width */
+  text-align: center;        /* Center text */
+  padding: 15px 0;           /* Vertical padding */
+  font-size: 14px;
+  font-weight: 500;
+  background-color: inherit; /* Use the page's existing background */
+  color: inherit;            /* Use the page's text color */
+  box-shadow: none;          /* Remove any shadows if present */
+  border: none;              /* Remove any borders */
+}
+
+
+/* Optional: stick footer at bottom of page */
+body, html {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-content {
+  flex: 1; /* Main content takes remaining space */
+}

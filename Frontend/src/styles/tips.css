@@ -1,0 +1,173 @@
+/* tips.css - Glass Panel with Clear Visibility */
+
+/* Global Styles */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e6f2e6, #f0f5f0);
+  color: #654811;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Background floating accents */
+body::before,
+body::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(120px);
+  z-index: 0;
+}
+
+body::before {
+  width: 400px;
+  height: 400px;
+  background: rgba(114, 54, 12, 0.15);
+  top: -150px;
+  left: -150px;
+}
+
+body::after {
+  width: 500px;
+  height: 500px;
+  background: rgba(131, 86, 10, 0.1);
+  bottom: -200px;
+  right: -200px;
+}
+
+/* Main content wrapper */
+.main-content {
+  display: flex;
+  justify-content: center;
+  padding: 4rem 1rem;
+  z-index: 1;
+  position: relative;
+}
+
+/* Single glass panel */
+.glass-panel {
+  background: rgba(125, 81, 15, 0.95); /* Darker green for better readability */
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 3rem;
+  max-width: 1000px;
+  width: 100%;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  color: #ffffff; /* Default text color white */
+}
+
+/* Profile section */
+.profile-card-tips {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.profile-img-tips {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid #501304;
+  object-fit: cover;
+  box-shadow: 0 6px 15px rgba(199, 119, 20, 0.25);
+}
+
+.profile-name-tips {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.profile-age-tips {
+  font-size: 1rem;
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Section Titles */
+.section-title-main-tips {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #49180d;
+  border-bottom: 2px solid #671d08;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+
+/* Tips content */
+.tips-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tip-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #9d4c0a;
+}
+
+.tip-sub-heading {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #9b8713;
+  margin-top: 0.5rem;
+}
+
+/* Lists */
+.tips-content ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  color: #040906;
+  margin: 0.3rem 0 1rem 0;
+}
+
+.tips-content li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .glass-panel {
+    padding: 2rem 1.5rem;
+  }
+
+  .profile-card-tips {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-name-tips {
+    font-size: 1.3rem;
+  }
+
+  .section-title-main-tips {
+    font-size: 1.5rem;
+  }
+
+  .tip-heading {
+    font-size: 1.3rem;
+  }
+
+  .tip-sub-heading {
+    font-size: 1.1rem;
+  }
+
+  .profile-img-tips {
+    width: 80px;
+    height: 80px;
+  }
+}
+

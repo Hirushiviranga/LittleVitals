@@ -1,0 +1,99 @@
+/* navbar1.css for navbar2 component */
+
+/* Main header container */
+.header {
+  background: #e9730c; 
+  padding: 12px 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+/* Flex layout for header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  height: 100px;
+  width: auto;
+  border-radius: 8px;
+}
+
+/* Navigation links */
+.nav {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-item {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+}
+
+.nav-item:hover {
+  color: #691e08; /* Soft green hover */
+  transform: translateY(-2px);
+}
+
+/* Sign Out button */
+.sign-out {
+  background: #ff4d4f;
+  color: white;
+  font-weight: 600;
+}
+
+.sign-out:hover {
+  background: #ff7875;
+  transform: scale(1.05);
+}
+
+/* Contact button */
+.contact {
+  background: none;
+  border: 1px solid white;
+  color: white;
+  font-weight: 500;
+  padding: 7px 12px;
+  border-radius: 6px;
+}
+
+.contact:hover {
+  background: white;
+  color: #113d18;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    align-items: center;
+  }
+
+  .nav-item {
+    width: 80%;
+    text-align: center;
+  }
+}
+

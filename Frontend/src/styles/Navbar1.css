@@ -1,0 +1,122 @@
+/* Main header container */
+.little-vitals-header {
+  padding: 12px 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+   /* background color */
+}
+
+/* Flex layout for header */
+/* Flex layout for header */
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px; /* space between logo and nav */
+}
+
+/* Make nav and auth buttons inline */
+.main-nav,
+.auth-container,
+.admin-link {
+  display: flex;
+  align-items: center;
+  gap: 100px; /* space between nav buttons */
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+
+/* Logo */
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-image {
+  height: 100px;
+  width: auto;
+  border-radius: 8px;
+}
+
+/* Navigation links (now includes Sign In + Admin) */
+.main-nav {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.nav-link {
+  background: none;
+  border: none;
+  color: rgb(126, 35, 17);
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #dd6e0d;
+  transform: translateY(-2px);
+}
+
+/* Auth buttons (styled but inline with nav items) */
+.auth-button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Sign In button */
+.login-button {
+  background: white;
+  
+}
+
+.login-button:hover {
+  background: #e6e6e6;
+}
+
+/* Admin button */
+.admin-button {
+  background: #ffc107;
+  color: #280d04;
+}
+
+.admin-button:hover {
+  background: #762504;
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header-content {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .main-nav {
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+  }
+}
+@media (max-width: 480px) {
+  .nav-link {
+    font-size: 0.9rem;
+  }
+
+  .auth-button {
+    font-size: 0.9rem;
+    padding: 5px 12px;
+  }
+}

@@ -1,0 +1,168 @@
+
+/* dashboard.css */
+
+/* General App Styles */
+.App {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 20px;
+}
+
+/* Main Content Grid */
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Profile Header */
+.profile-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-info h1.name {
+  font-size: 28px;
+  margin: 0;
+  color: #2c3e50;
+}
+
+.profile-info h2.age {
+  font-size: 16px;
+  margin-top: 5px;
+  color: #7f8c8d;
+}
+
+.profile-pic-container {
+  width: 100px;
+  height: 100px;
+}
+
+.profile-pic {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Content Grid */
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+}
+
+/* Left Panel Cards */
+.left-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.card-header .icon {
+  width: 24px;
+  height: 24px;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: #34495e;
+}
+
+.card-value {
+  font-size: 16px;
+  font-weight: 500;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+/* Right Panel Records */
+.right-panel {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow-x: auto;
+}
+
+.records-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.record-section {
+  overflow-x: auto;
+}
+
+.section-title {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #7e3f0b;
+}
+
+table th {
+  background-color: #68260c;
+  font-weight: 600;
+  color: #f9fdfa;
+}
+table td {
+  color: #000000; /* make text black */
+}
+table tr:hover {
+  background-color: #dab152;
+  color: #ffffff;}
+/* Error Message */
+.error {
+  padding: 20px;
+  background-color: #127506;
+  color: #c0392b;
+  border-radius: 10px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}

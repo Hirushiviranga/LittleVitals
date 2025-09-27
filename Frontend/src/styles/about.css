@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.app-contact {
+  font-family: 'Arial', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #ae7b14, #c88016, #c6c630, #113d18);
+  background-size: 400% 400%;
+  animation: gradientMove 20s ease infinite;
+  position: relative;
+  color: rgb(227, 88, 19);
+  padding: 2rem;
+}
+.app-container {
+  font-family: 'Arial', sans-serif;
+  background-color: #113d18;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Main about section */
+.main-about {
+  max-width: 1000px;
+  width: 90%;
+  padding: 3rem 2rem;
+  margin-top: 6rem; /* leave space for navbar if any */
+  background: rgba(255, 255, 255, 0.05); /* subtle frosted glass effect */
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+/* Welcome section */
+.welcome-section {
+  text-align: left;
+}
+
+.welcome-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  line-height: 1.3;
+  color: white;
+}
+
+.welcome-text {
+  font-size: 1.125rem;
+  margin-bottom: 1.25rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Buttons or links if needed */
+.main-about a,
+.main-about button {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #113d18;
+  background-color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.main-about a:hover,
+.main-about button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .welcome-title {
+    font-size: 2rem;
+  }
+
+  .welcome-text {
+    font-size: 1rem;
+  }
+
+  .main-about {
+    padding: 2rem 1.5rem;
+  }
+}

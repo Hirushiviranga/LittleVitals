@@ -1,0 +1,94 @@
+/* adminLogin.css */
+
+/* Base reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.admin-login-container {
+  font-family: 'Arial', sans-serif;
+  background-color: #dfa238;
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.admin-login-container h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  animation: fadeIn 1s ease forwards;
+}
+
+.admin-login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  width: 100%;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  animation: fadeIn 1.2s ease forwards;
+}
+
+.admin-login-container input {
+  padding: 0.8rem 1rem;
+  border: none;
+  border-radius: 50px;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.admin-login-container input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.admin-login-container input:focus {
+  background: rgba(255,255,255,0.2);
+}
+
+.admin-login-container button {
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #113d18;
+  background: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admin-login-container button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .admin-login-container h2 {
+    font-size: 2rem;
+  }
+
+  .admin-login-container form {
+    padding: 1.5rem;
+  }
+}

@@ -1,0 +1,441 @@
+/* dailymeals.css */
+
+/* General app styles */
+.app {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  color: #1a1a1a;
+  padding: 15px;
+}
+
+/* Main content */
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Container for nutrition panel */
+.container-nutrition {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Left panel - profile */
+.left-panel-nutrition {
+  flex: 1;
+  min-width: 220px;
+}
+
+.profile-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 15px;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
+}
+
+.profile-header-nutrition {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.profile-text .profile-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.profile-text .profile-age {
+  font-size: 13px;
+  color: #7f8c8d;
+  margin-top: 3px;
+}
+
+.profile-img-container {
+  width: 60px;
+  height: 60px;
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Left menu items */
+.menu-item {
+  padding: 10px 8px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  transition: all 0.2s ease;
+  text-align: center;
+  background-color: #edf5f1;
+  color: #2c3e50;
+}
+
+.menu-item:hover {
+  background-color: #d4f0d4;
+  color: #2e8b57;
+}
+
+.menu-item.active {
+  color: #ffffff;
+  background-color: #3c9451;
+}
+
+/* Right panel - nutrition records */
+.right-panel-nutrition {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  min-width: 300px;
+}
+
+.section-title-main {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+/* Meals sections */
+.meals-section {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 14px;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
+}
+
+.section-title-sub {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #34495e;
+}
+
+/* Scrollable meal cards */
+.scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 12px;
+  padding-bottom: 8px;
+}
+
+.meal-card {
+  min-width: 140px;
+  background-color: #d4f0d4;
+  border-radius: 12px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.meal-card:hover {
+  transform: translateY(-3px);
+}
+
+.meal-date {
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #2c3e50;
+  font-size: 13px;
+}
+
+.meal-text {
+  font-size: 12px;
+  margin: 2px 0;
+  color: #1a1a1a;
+}
+
+/* Charts */
+.chart-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+  justify-content: start;
+}
+
+.chart-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 60px;
+}
+
+.donut-chart {
+  width: 60px;
+  height: 60px;
+}
+
+.donut-ring {
+  stroke: #e0e0e0;
+}
+
+.donut-segment {
+  stroke-linecap: round;
+}
+
+.chart-label {
+  font-size: 11px;
+  margin-top: 3px;
+  text-align: center;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Distinct colors for charts */
+.chart-container:nth-child(1) .donut-segment { stroke: #4caf50; }  /* green */
+.chart-container:nth-child(2) .donut-segment { stroke: #2196f3; }  /* blue */
+.chart-container:nth-child(3) .donut-segment { stroke: #ff9800; }  /* orange */
+.chart-container:nth-child(4) .donut-segment { stroke: #e91e63; }  /* pink */
+.chart-container:nth-child(5) .donut-segment { stroke: #9c27b0; }  /* purple */
+
+/* Water intake chart */
+.water-intake-chart .chart-container {
+  margin-right: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .container-nutrition {
+    flex-direction: column;
+  }
+
+  .scroll-container {
+    justify-content: flex-start;
+  }
+
+  .left-panel-nutrition, .right-panel-nutrition {
+    min-width: 100%;
+  }
+
+  .meal-card {
+    min-width: 120px;
+  }
+
+  .donut-chart {
+    width: 50px;
+    height: 50px;
+  }
+
+  .chart-label {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-img-container {
+    width: 50px;
+    height: 50px;
+  }
+
+  .profile-text .profile-name {
+    font-size: 16px;
+  }
+
+  .profile-text .profile-age {
+    font-size: 12px;
+  }
+
+  .section-title-main {
+    font-size: 20px;
+  }
+
+  .section-title-sub {
+    font-size: 16px;
+  }
+}
+
+/* === Wrapper Layout === */
+.daily-meals-page-wrapper {
+  display: flex;
+  min-height: 100vh;
+  background: #d0932b; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* === Sidebar === */
+.sidebar {
+  width: 220px;
+  background: #a56c1f; 
+  padding: 30px 20px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.3);
+}
+
+.sidebar a {
+  text-decoration: none;
+  font-weight: 700;
+  color: #fff;
+  background: transparent;
+  padding: 12px 16px;
+  border-radius: 8px;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.sidebar a:hover {
+  background: #8b5819;
+}
+
+.sidebar a.active {
+  background: #b4bd70;
+  color: #2c2c2c;
+}
+
+/* === Main Content === */
+.daily-meals-page-content {
+  flex: 1;
+  padding: 30px;
+  color: #5c2f06;
+}
+
+.daily-meals-page-content h2 {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* === Add Meal Button === */
+.add-meal-btn {
+  background: #b4bd70;
+  color: #2c2c2c;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: 0.2s ease;
+}
+
+.add-meal-btn:hover {
+  background: #9aa55a;
+}
+
+/* === Popup Form === */
+.popup-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.popup-form h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #5c2f06;
+}
+
+.popup-form label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: 600;
+}
+
+.popup-form input,
+.popup-form select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  color:#2c2c2c;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.form-actions button {
+  flex: 1;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form-actions button:first-child {
+  background: #b4bd70;
+  color: #2c2c2c;
+}
+
+.form-actions button:last-child {
+  background: #ccc;
+  color: #2c2c2c;
+}
+
+/* === Meals Table === */
+.meals-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.meals-table th,
+.meals-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.meals-table th {
+  background: #a56c1f;
+  color: #fff;
+}
+
+.meal-item {
+  background: #ecf9f1;
+  padding: 6px 8px;
+  border-radius: 6px;
+  margin: 5px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.meal-item button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  margin-left: 6px;
+  font-size: 14px;
+  transition: transform 0.2s;
+}
+
+.meal-item button:hover {
+  transform: scale(1.2);
+}
+
+/* === Responsive === */
+@media (max-width: 900px) {
+  .daily-meals-page-wrapper {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+}

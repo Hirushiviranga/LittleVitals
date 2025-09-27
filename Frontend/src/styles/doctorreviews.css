@@ -1,0 +1,251 @@
+/* doctorreviews.css */
+
+/* General app styles */
+.app {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  color: #1a1a1a;
+  padding: 15px;
+}
+
+/* Main content */
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Container for doctor reviews */
+.container-doctor-reviews {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Left panel - profile */
+.left-panel-reviews {
+  flex: 1;
+  min-width: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.profile-card-reviews {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  width: 100%;
+  max-width: 250px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-header-reviews {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.profile-text-reviews .profile-name-reviews {
+  font-size: 20px;
+  font-weight: 700;
+  color: #763210;
+  margin: 0;
+}
+
+.profile-text-reviews .profile-age-reviews {
+  font-size: 14px;
+  color: #7f8c8d;
+  margin: 0;
+}
+
+.profile-img-container-reviews {
+  width: 70px;
+  height: 70px;
+}
+
+.profile-img-reviews {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Right panel - review content */
+.right-panel-reviews {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 300px;
+}
+
+/* Section titles */
+.section-title-main-reviews {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.section-title-sub-reviews {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #663809;
+}
+
+/* BMI chart */
+.bmi-chart {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.chart-image {
+  max-width: 100%;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Scrollable records */
+.scroll-container-reviews {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding-bottom: 10px;
+}
+
+.record-card {
+  min-width: 140px;
+  background-color: #d4f0d4;
+  border-radius: 14px;
+  padding: 12px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.record-card:hover {
+  transform: translateY(-4px);
+}
+
+.record-date {
+  font-weight: 700;
+  margin-bottom: 4px;
+  font-size: 13px;
+  color: #693c09;
+}
+
+.record-type {
+  font-size: 13px;
+  margin: 2px 0;
+  color: #1a1a1a;
+}
+
+.record-day {
+  font-size: 12px;
+  color: #555;
+}
+
+/* Doctor remarks */
+.remarks-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.remark-card {
+  background-color: #ffffff;
+  padding: 12px 14px;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.remark-text {
+  font-size: 14px;
+  color: #2c3e50;
+}
+
+.remark-date {
+  font-weight: 700;
+  color: #94663c;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .container-doctor-reviews {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .scroll-container-reviews {
+    justify-content: flex-start;
+  }
+
+  .left-panel-reviews,
+  .right-panel-reviews {
+    min-width: 100%;
+  }
+
+  .record-card {
+    min-width: 130px;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-img-container-reviews {
+    width: 60px;
+    height: 60px;
+  }
+
+  .profile-text-reviews .profile-name-reviews {
+    font-size: 18px;
+  }
+
+  .profile-text-reviews .profile-age-reviews {
+    font-size: 12px;
+  }
+
+  .section-title-main-reviews {
+    font-size: 20px;
+  }
+
+  .section-title-sub-reviews {
+    font-size: 16px;
+  }
+}
+
+/* === Layout wrapper: Sidebar + Content === */
+.doctor-reviews-page {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  flex-direction: row-reverse; /* 👈 sidebar goes to the right */
+}
+
+/* Sidebar column */
+.doctor-reviews-page > .sidebar {
+  flex: 0 0 220px;
+  min-height: 100vh;
+  background: #a56820;
+  color: #fff;
+}
+
+/* Content column */
+.doctor-reviews-content {
+  flex: 1;
+  padding: 20px;
+  background: linear-gradient(135deg, #f8f4ec, #fdfaf6);
+  overflow-y: auto;
+}

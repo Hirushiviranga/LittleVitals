@@ -1,0 +1,140 @@
+.sidebar {
+  width: 220px;
+  background: #ffffff;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-right: 2px solid #000;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+
+.logo {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #113d18; /* hospital green */
+}
+
+.menu {
+  list-style: none;
+  width: 100%;
+  padding: 0;
+}
+
+.menu li {
+  width: 100%;
+}
+
+.menu li a {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  color: #6d2207;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.menu li a:hover,
+.menu li a.active {
+  background: rgba(208, 154, 37, 0.1);
+  border-left: 4px solid #75480d;
+  font-weight: bold;
+}
+
+.menu li a i {
+  margin-right: 10px;
+}
+/* sidebar.css */
+/* sidebar.css */
+
+/* Main sidebar container */
+.sidebar {
+  width: 250px;
+  background-color: #ab7517; /* Dark green background */
+  padding: 2rem 1.5rem;
+  color: white;
+  min-height: 100vh;
+  position: sticky;
+  top: 80px; /* Adjust to match your navbar height */
+  border-radius: 10px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Logo */
+.sidebar .logo {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2.5rem;
+  display: flex;
+  justify-content: center;
+  color: #ffffff;
+}
+
+/* Menu items */
+.sidebar .menu {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+/* Menu links */
+.sidebar .menu li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.2rem; /* larger font */
+  padding: 12px 16px; /* bigger clickable area */
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.2s ease;
+}
+
+/* Active & hover states */
+.sidebar .menu li a:hover,
+.sidebar .menu li a.active {
+  background-color: #a9ae63; /* Soft green highlight */
+  color: #624a09;
+  transform: translateX(4px);
+  font-weight: 700;
+}
+
+/* Optional: icon size */
+.sidebar .menu li a i {
+  font-size: 1.3rem; /* make icons more visible */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    top: 0;
+    border-radius: 0;
+    padding: 1rem;
+  }
+
+  .sidebar .menu {
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 0;
+  }
+
+  .sidebar .menu li a {
+    font-size: 1rem;
+    padding: 8px 10px;
+    color:#000;
+  }
+}
+
